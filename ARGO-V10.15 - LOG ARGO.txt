@@ -1,0 +1,86 @@
+api.ts:152 WebSocket connection to 'ws://localhost:8000/ws/chat?project_id=(response)%20=%3E%20{%20%20%20%20%20%20%20%20%20%20const%20aiMsg%20=%20{%20%20%20%20%20%20%20%20%20%20%20%20id:%20Date.now().toString(),%20%20%20%20%20%20%20%20%20%20%20%20role:%20%22assistant%22,%20%20%20%20%20%20%20%20%20%20%20%20content:%20response.message,%20%20%20%20%20%20%20%20%20%20%20%20timestamp:%20response.timestamp,%20%20%20%20%20%20%20%20%20%20%20%20sources:%20response.sources,%20%20%20%20%20%20%20%20%20%20%20%20confidence:%20response.confidence%20%20%20%20%20%20%20%20%20%20};%20%20%20%20%20%20%20%20%20%20setMessages((prev)%20=%3E%20[...prev,%20aiMsg]);%20%20%20%20%20%20%20%20%20%20setIsLoading(false);%20%20%20%20%20%20%20%20}' failed: 
+createWebSocket	@	api.ts:152
+ChatInterface.tsx:123 Using REST API fallback
+:8000/api/chat:1 
+ Failed to load resource: net::ERR_CONNECTION_REFUSED
+ChatInterface.tsx:144 Chat error: TypeError: Failed to fetch
+    at Object.sendMessage (api.ts:133:28)
+    at handleSend (ChatInterface.tsx:124:40)
+    at handleKeyDown (ChatInterface.tsx:167:7)
+handleSend	@	ChatInterface.tsx:144
+browser-integration.js:2 port disconnected from addon code: 78887838-d5e6-482c-a93e-6004f3233062
+(anonymous)	@	browser-integration.js:2
+
+------------------------------------------
+
+←[32mINFO←[0m:     Will watch for changes in these directories: ['C:\\Users\\crdegoycoechea\\ARGO']
+←[32mINFO←[0m:     Uvicorn running on ←[1mhttp://0.0.0.0:8000←[0m (Press CTRL+C to quit)
+←[32mINFO←[0m:     Started reloader process [←[36m←[1m21180←[0m] using ←[36m←[1mWatchFiles←[0m
+2025-11-27 19:23:08 - IntelligencePipeline - WARNING - ⚠️ Intelligence plugins not available (No module named 'plugins.intelligence'). Pipeline will run in NO-OP mode.
+←[32mINFO←[0m:     Started server process [←[36m26800←[0m]
+←[32mINFO←[0m:     Waiting for application startup.
+2025-11-27 19:23:09 - Bootstrap - INFO - Logging initialized successfully
+2025-11-27 19:23:09 - Bootstrap - INFO - Initializing Unified Database
+2025-11-27 19:23:10 - Database - INFO - Database initialized: C:\Users\crdegoycoechea\ARGO\data\argo_unified.db
+2025-11-27 19:23:10 - Bootstrap - INFO - Unified Database initialized successfully
+2025-11-27 19:23:10 - Bootstrap - INFO - Initializing Model Router
+2025-11-27 19:23:10 - LLMProvider - INFO - ✅ OpenAI provider initialized
+2025-11-27 19:23:10 - LLMProvider - INFO - ✅ Anthropic provider initialized
+2025-11-27 19:23:10 - ModelRouter - INFO - ModelRouter inicializado - Providers: ['openai', 'anthropic'], Budget: $0/month
+2025-11-27 19:23:10 - Bootstrap - INFO - Model Router initialized successfully
+2025-11-27 19:23:10 - Bootstrap - INFO - Initializing Library Manager
+2025-11-27 19:23:10 - Database - INFO - Proyecto creado: Biblioteca Global [ID: LIBRARY, Type: library]
+2025-11-27 19:23:10 - LibraryManager - INFO - Proyecto LIBRARY creado
+2025-11-27 19:23:10 - LibraryManager - INFO - Estructura de biblioteca creada en C:\Users\crdegoycoechea\ARGO\data\library
+2025-11-27 19:23:10 - LibraryManager - INFO - LibraryManager inicializado - Path: C:\Users\crdegoycoechea\ARGO\data\library
+2025-11-27 19:23:15 - GoogleDriveSync - WARNING - No LIBRARY_DRIVE_FOLDER_ID configured
+2025-11-27 19:23:15 - GoogleDriveSync - INFO - Google Drive sync not configured
+2025-11-27 19:23:15 - Bootstrap - INFO - Google Drive sync not available
+2025-11-27 19:23:15 - Bootstrap - INFO - Library Manager initialized successfully
+2025-11-27 19:23:15 - Bootstrap - INFO - Initializing Project: DEFAULT_PROJECT
+2025-11-27 19:23:15 - Database - INFO - Proyecto creado: DEFAULT_PROJECT [ID: DEFAULT_PROJECT, Type: standard]
+2025-11-27 19:23:15 - Bootstrap - INFO - Created new project: DEFAULT_PROJECT
+2025-11-27 19:23:15 - Bootstrap - INFO - Active project: DEFAULT_PROJECT (standard)
+2025-11-27 19:23:15 - Bootstrap - INFO - Initializing Project Components
+2025-11-27 19:23:15 - FastAPI - ERROR - ❌ Startup failed: No module named 'langchain_chroma'
+Traceback (most recent call last):
+  File "C:\Users\crdegoycoechea\ARGO\backend\main.py", line 138, in startup
+    argo_system = initialize_argo()
+                  ^^^^^^^^^^^^^^^^^
+  File "C:\Users\crdegoycoechea\ARGO\core\bootstrap.py", line 450, in initialize_argo
+    return bootstrap.initialize(project_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\crdegoycoechea\ARGO\core\bootstrap.py", line 97, in initialize
+    project_components = self._init_project_components(project)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\crdegoycoechea\ARGO\core\bootstrap.py", line 267, in _init_project_components
+    vectorstore = self._init_vectorstore(project_path, "project")
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\crdegoycoechea\ARGO\core\bootstrap.py", line 298, in _init_vectorstore
+    from langchain_chroma import Chroma
+ModuleNotFoundError: No module named 'langchain_chroma'
+←[31mERROR←[0m:    Traceback (most recent call last):
+  File "C:\Users\crdegoycoechea\ARGO\venv\Lib\site-packages\starlette\routing.py", line 693, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+  File "C:\Users\crdegoycoechea\ARGO\venv\Lib\site-packages\starlette\routing.py", line 569, in __aenter__
+    await self._router.startup()
+  File "C:\Users\crdegoycoechea\ARGO\venv\Lib\site-packages\starlette\routing.py", line 670, in startup
+    await handler()
+  File "C:\Users\crdegoycoechea\ARGO\backend\main.py", line 138, in startup
+    argo_system = initialize_argo()
+                  ^^^^^^^^^^^^^^^^^
+  File "C:\Users\crdegoycoechea\ARGO\core\bootstrap.py", line 450, in initialize_argo
+    return bootstrap.initialize(project_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\crdegoycoechea\ARGO\core\bootstrap.py", line 97, in initialize
+    project_components = self._init_project_components(project)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\crdegoycoechea\ARGO\core\bootstrap.py", line 267, in _init_project_components
+    vectorstore = self._init_vectorstore(project_path, "project")
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\crdegoycoechea\ARGO\core\bootstrap.py", line 298, in _init_vectorstore
+    from langchain_chroma import Chroma
+ModuleNotFoundError: No module named 'langchain_chroma'
+
+←[31mERROR←[0m:    Application startup failed. Exiting.
+
